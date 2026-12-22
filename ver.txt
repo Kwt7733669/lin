@@ -1,3 +1,3 @@
-ver=v351
-sha256=26cc5f9910826df2f92f82bac3d6e8597440eb1047b78825434a792df2ef0b28
+ver=v358
+sha256=c28d5d802437962f3643a7e3c02b6134f67cedd4da5d0ecf6d10946f02bd9040
 url=https://raw.githubusercontent.com/kwt7733669/lin/main/dinput.dll
