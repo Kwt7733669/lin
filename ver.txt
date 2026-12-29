@@ -1,5 +1,5 @@
-ver=v370
-sha256=5871df73fc9cb3e6cc9095db8cef9a5a6c43c30e12a0fde0adb5f0dc128beff1
+ver=v371
+sha256=7af70e6aa84d90a19bf68e279067c7a2533100e09349fc52139421d2868978ab
 url=https://raw.githubusercontent.com/kwt7733669/lin/main/dinput.dll
 buff_sha256=1824cab5a8e7b3825669df5288265f5c69f4c79e5e84a07aed85120016aadf95
 buff_url=https://raw.githubusercontent.com/kwt7733669/lin/main/buffdesc-k.tbl
